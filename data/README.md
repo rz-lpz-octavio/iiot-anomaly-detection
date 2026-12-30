@@ -32,7 +32,7 @@ cd SKAB
 git checkout b2c0d46c2971dcbfe71e26087b6d231998bb91c2
 ```
 
-**Download date:** 2025-01-15
+**Download date:** 2026-01-15
 
 ### Data Structure
 
@@ -60,7 +60,7 @@ Each dataset contains 11 columns:
 | `Temperature` | Engine body temperature | Celsius |
 | `Thermocouple` | Fluid temperature | Celsius |
 | `Voltage` | Electric motor voltage | Volt |
-| `RateRMS` | Flow rate | L/min |
+| `Volume Flow RateRMS` | Flow rate | L/min |
 | `anomaly` | Outlier detection label | 0 or 1 |
 | `changepoint` | Changepoint detection label | 0 or 1 |
 

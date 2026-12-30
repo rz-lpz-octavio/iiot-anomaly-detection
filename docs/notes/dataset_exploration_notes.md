@@ -1,6 +1,6 @@
 # Dataset Exploration Notes - SKAB
 
-**Date:** 2025-01-15
+**Date:** 2026-01-15
 **Dataset:** SKAB (Skoltech Anomaly Benchmark)
 **Source:** https://github.com/waico/SKAB
 
@@ -90,7 +90,7 @@ cd SKAB
 git checkout b2c0d46c2971dcbfe71e26087b6d231998bb91c2
 ```
 
-**Download date:** 2025-01-15
+**Download date:** 2026-01-15
 
 ---
 
@@ -123,7 +123,7 @@ Each CSV file contains the following columns:
 6. `Temperature` - Engine body temperature (Celsius)
 7. `Thermocouple` - Fluid temperature in circulation loop (Celsius)
 8. `Voltage` - Electric motor voltage (Volt)
-9. `RateRMS` - Circulation flow rate (Liter per minute)
+9. `Volume Flow RateRMS` - Circulation flow rate (Liter per minute)
 10. `anomaly` - Binary label for outlier detection (0=normal, 1=anomalous)
 11. `changepoint` - Binary label for changepoint detection (0=normal, 1=changepoint)
 
